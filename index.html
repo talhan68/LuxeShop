@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LuxeShop — Webshop</title>
+<style>
+:root{
+ --gold:#d4af37;
+ --dark:#0b0b0b;
+ --card:#161616;
+ --muted:#bbbbbb;
+ --radius:12px;
+ --trans:.25s ease;
+ font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+ color-scheme: dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--dark);color:#fff;-webkit-font-smoothing:antialiased}
+/* Header */
+.header{
+ position:sticky;top:0;background:linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.35));
+ backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:space-between;padding:14px 28px;z-index:50;border-bottom:1px solid rgba(255,255,255,0.03)
+}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:54px;height:54px;display:inline-block}
+.site-title{font-weight:700;color:var(--gold);letter-spacing:.6px}
+.since{font-size:12px;color:var(--gold)}
+.nav{display:flex;gap:18px;align-items:center}
+.nav a{color:#fff;text-decoration:none;font-weight:600;opacity:.95;transition:var(--trans)}
+.nav a:hover{color:var(--gold)}
+.lang-switch{display:flex;gap:8px}
+.lang-btn{background:transparent;border:1px solid rgba(255,255,255,0.08);padding:8px 10px;border-radius:8px;color:#fff;cursor:pointer;transition:var(--trans);font-weight:600}
+.lang-btn.active{background:var(--gold);color:#000;border-color:var(--gold)}
+.btn{
+  background:var(--gold);
+  color:#000;
+  padding:10px 16px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:700;
+  cursor:pointer;
+  border:none;
+  transition:all 0.3s ease;
+  box-shadow:0 4px 12px rgba(212,175,55,0.4);
+}
+.btn:hover{
+  filter:brightness(1.1);
+  box-shadow:0 6px 18px rgba(212,175,55,0.6);
+}
+/* Hero */
+.hero{
+ min-height:72vh;display:flex;align-items:center;justify-content:center;text-align:center;
+ background-size:cover;background-position:center;color:#fff;padding:60px 20px;position:relative;
+}
+.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.6))}
+.hero-inner{position:relative;max-width:980px;z-index:2;padding:30px}
+.hero h1{font-size:44px;margin:0 0 10px;letter-spacing:1px}
+.hero p{color:var(--muted);font-size:18px;margin:0 0 18px;line-height:1.6}
+/* Sections */
+.container{max-width:1100px;margin:0 auto;padding:48px 20px}
+.section-title{font-size:28px;color:#fff;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 6px 18px rgba(0,0,0,0.4)}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:12px}
+.card h3{margin:6px 0 6px;font-size:18px}
+.price{color:var(--gold);font-weight:800;margin-bottom:10px}
+.about p{color:var(--muted);line-height:1.7;font-size:17px}
+/* Reviews */
+.review p{color:var(--muted);line-height:1.6}
+.stars{color:var(--gold);font-weight:800;margin-bottom:8px}
+/* Reviews "meer zien" hidden */
+.hidden{display:none}
+/* Footer */
+.footer{padding:30px 20px;text-align:center;color:var(--muted);border-top:1px solid rgba(255,255,255,0.02);margin-top:40px}
+/* Responsive */
+@media (max-width:700px){
+ .hero h1{font-size:28px}
+ .hero p{font-size:16px}
+ .logo{width:44px;height:44px}
+ .nav{gap:10px}
+}
+</style>
+</head>
+<body>
+<header class="header">
+<div class="brand">
+<!-- Goud logo ChatGPT-achtig -->
+<svg class="logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LuxeShop logo">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffdd88"/>
+      <stop offset="1" stop-color="#b5892b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="40" fill="url(#g)"/>
+  <path d="M30,50 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0" fill="none" stroke="#000" stroke-opacity="0.2" stroke-width="3"/>
+</svg>
+<div>
+  <div class="site-title">LuxeShop</div>
+  <div class="since">Sinds 2021</div>
+</div>
+</div>
+<nav class="nav" aria-label="Hoofd navigatie">
+<a href="#home">Home</a>
+<a href="#about">Over ons</a>
+<a href="#cursussen">Cursussen</a>
+<a href="#reviews">Reviews</a>
+<div style="width:10px"></div>
+<div class="lang-switch" role="tablist" aria-label="Talen">
+<button class="lang-btn active" data-lang="nl">NL</button>
+<button class="lang-btn" data-lang="en">EN</button>
+<button class="lang-btn" data-lang="fr">FR</button>
+</div>
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero" aria-labelledby="home-title" 
+ style="background-image:url('https://images.unsplash.com/photo-1532996128473-6b8f511d4b50?auto=format&w=2600&q=90');">
+<div class="overlay"></div>
+<div class="hero-inner">
+<h1 id="home-title">Investeer in jezelf. Bouw vrijheid.</h1>
+<p>Premium digitale cursussen voor ondernemers die groot willen denken.</p>
+<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px">
+<a class="btn" href="#cursussen">Bekijk cursussen</a>
+<a class="btn" href="#about">Over ons</a>
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container about">
+<h2 class="section-title">Over ons</h2>
+<p class="short">
+Ik ben een 26-jarige online ondernemer die op mijn 19e mijn eerste €10.000 in één maand verdiende. Sinds 2021 verkoop ik digitale cursussen wereldwijd en hebben we honderden mensen geholpen om financieel sterker te worden.
+</p>
+<p class="hidden long">
+Tegenwoordig werken mijn team en ik samen en kunnen we op jonge leeftijd echt genieten van het leven. Er zijn tegenwoordig veel mensen die cursussen verkopen, maar de meeste zijn helaas oplichters die je niet moet vertrouwen. Wij geloven in transparantie, kwaliteit en echte resultaten. Onze missie is om mensen praktische tools en mindset te geven om onafhankelijke inkomsten te creëren en een betere toekomst op te bouwen.
+</p>
+<div style="text-align:center;margin-top:18px">
+<button class="btn" id="moreAboutBtn">Meer zien</button>
+</div>
+</div>
+</section>
+
+<!-- COURSES -->
+<section id="cursussen">
+<div class="container">
+<h2 class="section-title">Onze digitale cursussen</h2>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&w=1600&q=80" alt="">
+<h3>Crypto Money Master</h3>
+<p>Volledige cursus: strategie, risicovermijding en passief inkomen.</p>
+<div class="price">€49,95</div>
+<a class="btn" href="#">Koop nu</a>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68?auto=format&w=1600&q=80" alt="">
+<h3>Webshop Masterclass</h3>
+<p>Stap-voor-stap webshop bouwen die omzet genereert.</p>
+<div class="price">€39,95</div>
+<a class="btn" href="#">Koop nu</a>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&w=1600&q=80" alt="">
+<h3>Social Media Secrets</h3>
+<p>Praktische strategieën voor TikTok, Instagram en advertenties.</p>
+<div class="price">€29,95</div>
+<a class="btn" href="#">Koop nu</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+<div class="container">
+<h2 class="section-title">Reviews</h2>
+
+<div class="card review">
+<div class="stars">★★★★★</div>
+<p>
+“Ik had totaal geen ervaring met online verkopen. Dankzij de cursus en persoonlijke begeleiding van het team kon ik binnen 4 weken mijn eerste webshop live zetten. Nu heb ik meerdere kanalen lopen en een stabiel inkomen. Dit heeft mijn financiële toekomst echt veranderd.” — Bas
+</p>
+</div>
+
+<div class="card review">
+<div class="stars">★★★★★</div>
+<p>
+“Diep in de schulden, na de cursus begon ik online te verdienen en binnen 2 maanden grotendeels schuldenvrij. De begeleiding is professioneel en menselijk en heeft me vertrouwen gegeven om door te zetten.” — Layla
+</p>
+</div>
+
+<div class="card review">
+<div class="stars">★★★★☆</div>
+<p>
+“Zeer professioneel, veel voorbeelden en praktijk. Ik heb geleerd te investeren, omzet te verhogen en mijn online business echt op te bouwen.” — Marco
+</p>
+</div>
+
+<!-- extra reviews -->
+<div class="card review hidden more">
+<div class="stars">★★★★★</div>
+<p>
+“Ik verdien nu via meerdere kanalen online en kon mijn familie helpen. De cursus gaf structuur en vertrouwen. Het team stond altijd klaar met advies en tips.” — Amir
+</p>
+</div>
+
+<div class="card review hidden more">
+<div class="stars">★★★★★</div>
+<p>
+“De combinatie van mindset, techniek en marketing werkte direct. Binnen enkele weken zag ik de eerste resultaten en voelde ik me veel zekerder over mijn online activiteiten.” — Yara
+</p>
+</div>
+
+<div style="text-align:center;margin-top:18px">
+<button class="btn" id="moreBtn">Meer zien</button>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<div>© 2025 LuxeShop — Alle rechten voorbehouden</div>
+</footer>
+
+<script>
+document.getElementById('moreBtn').addEventListener('click', function(){
+  const hiddenReviews = document.querySelectorAll('.review.more');
+  hiddenReviews.forEach(r=>r.classList.toggle('hidden'));
+  this.textContent = hiddenReviews[0].classList.contains('hidden') ? 'Meer zien' : 'Minder';
+});
+
+document.getElementById('moreAboutBtn').addEventListener('click', function(){
+  const longText = document.querySelector('.about .long');
+  longText.classList.toggle('hidden');
+  this.textContent = longText.classList.contains('hidden') ? 'Meer zien' : 'Minder';
+});
+</script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
